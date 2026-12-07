@@ -1,0 +1,36 @@
+everything is cc0 (public domain) except the deltarune explosion at the bottom
+
+characters, principal, tiles: kenney.nl topdown shooter pack
+https://opengameart.org/content/topdown-shooter
+(downscaled and recolored for an 8-bit look)
+
+desks: table and chair from the same kenney topdown shooter pack, put together
+with the old "pencil 2" pencil and a small kenney test paper on top (downscaled, recolored per map)
+
+ruler: "cc0 tool icons" on opengameart (openclipart sheet)
+https://opengameart.org/content/cc0-tool-icons
+
+desk pencil: "pencil 2" on opengameart
+https://opengameart.org/content/pencil-2
+
+thrown pencil: "pencil and eraser" on opengameart, 4th pencil on the sheet
+https://opengameart.org/content/pencil-and-eraser
+(turned sideways, outlined)
+
+test paper: 7soul1 sheet from "cc0 document icons" on opengameart
+https://opengameart.org/content/cc0-document-icons
+(shrunk, outlined, red f added)
+
+ui text images (assets/game/ui) drawn with "ascii bitmap font oldschool" by domsson
+https://opengameart.org/content/ascii-bitmap-font-oldschool
+
+sound effects: juhani junkala, the essential retro video game sound effects collection
+https://opengameart.org/content/512-sound-effects-8-bit-style
+
+music: juhani junkala, 5 chiptunes (action)
+https://opengameart.org/content/5-chiptunes-action
+
+explosion sprite and sound: deltarune (toby fox), spr_realisticexplosion and snd_badexplosion
+not cc0!!!
+https://gamebanana.com/mods/328867 (found it in a random tf2 mod)
+sound from https://deltarune.wiki/w/File:Explosion_music.mp3
